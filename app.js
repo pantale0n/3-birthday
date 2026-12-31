@@ -8,7 +8,7 @@ function ageIn (age) {
     const diffMs = end - start; 
     const diffDays = Math.trunc((diffMs / (1000 * 60 * 60 * 24)) /365);
 
-    if (diffDays > 14) {
+    if (diffDays >= 14) {
         return true;
     }
 
